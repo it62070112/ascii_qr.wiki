@@ -1,1 +1,17 @@
-Welcome to the ascii_qr wiki!
+# Feature: ค้นหาและจองเตียง
+## USER FLOW
+- ผู้ใช้คือ "ผู้ใช้งานที่ต้องการเตียง"
+- ขั้นตอนการใช้งานคือ <br>
+<span></span> 1. ไปที่หน้าการค้นหาเตียง <br>
+<span></span> 2. ค้นหาเตียงที่ว่างอยู่ - กรอกข้อมูลของรูปแบบของเตียงที่ต้องการ <br>
+<span></span> 3. ทำการจองเตียง (หลังจากที่ได้ทำการเลือกเตียงที่ตรงกับความต้องการของผู้ใช้เรียบร้อยแล้ว) <br>
+<span></span> 4. ยืนยันการจองเตียง (หลังจากที่ได้ทำการกรอกข้อมูลส่วนตัวของผู้จองและอ่านรายละเอียดแล้ว)
+## UI FLOW
+- Main Page <br>
+<img src="https://lh3.googleusercontent.com/eZdYaf6Oa7WyqFn2rQUD7Nx-GiZcYpIle0aVQysPL8VlzjsQhPHRdrRBuKVzx-gktsn5qhNEWnPnIGDlksF6lTjayfwxs1Uws_2gt67peldvMDAONSY0xnICPFrObOiy08pxhqwKJJKhmye5YoLBmVDp-zDj9so5D_gSgMsvedJ_yEPiKdqEmNBJExgy-3Wj90O-FIqjiUOvUa1e1N3HNKoQUydk16gPN3IXmwj2gKYWwHvY19e40QIItkTQqhu3cKGkuOQl9xTH9vVTATvk8PsFTP9ubBAIFSrzzLILEMbIPsTDme5TH6rxXqgEDJU6rkCNQHaM0X3HlzrobejkNseTFUSBAxiXWuGFUVoUbYoA6edzyJbNrFoF_OvauKC9MSk9SrlQ8aIWQhrVXoht1vlr3QpY8jRyZDYF5tGYX7C5BvvKNhP5h4x3uBRljo4uCq44-zxL7NcEZBCAjjdoPSdc4cPYAOBKETvovH-NLZhFc16jTxd3FbEzpiON5wKQfwE0BvHtSZhroHttr9djU2NNVIvX0-yvuJwDUuYWQkXn7dZUAYEfWdrBQZ9ptG_C8X7M0eBUWWKKfft8HSTLCKIwrB6lWYDYcV0N5gpX2RDjpPXNlx3C9d-r_LHAh_p0oZZUBKWlZyIyCWcnykK4DSY-Up_bUWZhDYGzrK-DyZx7OFOJ3TBF1KKVdzjJsUB8CQYhaUzbnCPxnbAiuQq3AnRy=w1353-h933-no?authuser=3" alt="searchingAndReservingBedFeature_mainPage" height="400"> <br>
+- หน้าแสดงผลลัพธ์การค้นหาเตียง <br>
+<img src="https://lh3.googleusercontent.com/4wDZ2kZVffVLxLudl3JdTFozsuiiVb5FbUNxFVT7bTc-YijF938edlYObX71C1SkcRLtOfXpbpvMixSvoomqHaIQsRIkojQocc6BH9gyu9x-n3VTLj2Vc6SC3KlQnVEQcv7jBj_TgjibUQ4pr332GS05Jxj_J-5zUT5LCpi699brN8FLZED_xm5QC6e5Ou66zgMs5B-RsXG0O6uuZLRVvnuP12sAuj8J6-_dJdBpPoeTVMesGmhBoRfdmHOcz8Il2U1jLoQgO_K_HVNjNMTmLWS2qs6mfLsiphKZ1qT-X-NUUNH54xmiEEqamzelvezZQc-E1lN1mMIlyYnZS3pok0hIwpCDFjMj_dVdTR7QvKCG8L67q1WOFje3KWR8G1Nm9QHtBgCFptWiaktLjBz0yOHKz1GpcLQ9q7wwPACYWaBlRgFmKx3k6aJWSVHm_i5tkavxwZUIr-3luoQYP6RdvbXsqaJYvmKEJtozk8mmIRd8JZ8CI3QXYevSbpBvGTVsUtl3wOYCc5Hh0w6M9FWYX0MXxW3tbrvSq_LWQk_x30IQsWLSNEWThikFGy3Hg_kn6YPD_rYy0SnXZfJ4unK3ZkYEoi3CwgUpRRUywznFNL5G5fOS7gzo4JbC_oN958HyiKy-8TNLfxwqXRbVaLXEaqtzUMiEeSPPJcByx2IuqbvrlTjczHanRDORk6q4HroUe2QvnAzFgOnd1M1oQqiSsSzl=w1060-h860-no?authuser=3" alt="searchingAndReservingBedFeature_bedSearchingResultsPage" height="400"> <br>
+- หน้ายืนยันการจองเตียง <br>
+<img src="https://lh3.googleusercontent.com/E_k3oMrlsC6wZ_Iv9aw9idfGV11U8WguneumHN1sIOCQJ4FHlE46anK2hqrVTejBQ-PJaQDeqWqjp9rKr1EVuCA3tlTowYxCwo4ooLbEXYUAd4lFCm4QQCPnK8rWDyOo16gK_RgwtlxIKY1HHgaeueRHiAnd3Bbd8YGOJbCAWF3ncGXv0KkbBgPRlfL43XI81xIT2fFx16MZzWOF2x-HCC-qoOYPqjPi5VZkdk-US3uKz4bv4FwBlRbZoHPOdK2Q3RwiMtGi2B3bdaBtT8t421YcXr2QYfG72Qh6nA6umNyEVUfqP3pFlk2Xi-vjscdK9VEYpLk90_UZoRV8PekwhkioAbKIg4eSZEn9L1UVAlWqNvlZz56IlzUa5sG_sdFieq7U-t6EdiqAKOxsPki_82asfnwMu-mAsGRFvG0ui4SIIDVT-mR0YKUwpDTSSNn1Jqjo3yJsggFgNbj-oAM5oMMCoQCqK5FSIJFDKTB-k9xKEfLWme7ACzW1Oo5y3j6nTveuex9YVAvs_cpdSB1L_c_q9y8WidnaVVK06dpPcoiwjxirG9xfBKrsKFuOUy23GW03IsFIy5ROtLdPBRW_QSfVI14miNJVK0GIiZv399Lpyv_qkoX1xFajtwQqrPr4YRBDPiXPgIxpA_1YRashD1GBXrNltvDx9-nnaispvmvyjb32Y80ms6R9DYgZa11-2h8dLBduhEU9vpeFh5f2IAta=w963-h933-no?authuser=3" alt="" height="400"> <br>
+## ACCEPTANCE TEST
+
